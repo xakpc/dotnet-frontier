@@ -50,6 +50,7 @@
 | Project | Description | Version | Last activity |
 |---|---|---|---|
 | Basalt | Experimental capability-based operating system written in C# using NativeAOT, to be open-sourced under MIT when ready. | No release | Not public yet |
+| [cs-linux](https://github.com/guitarrapc/cs-linux) | Real Linux kernel translated to C# that runs Linux programs and container images inside a .NET process. | ![Version](https://img.shields.io/nuget/vpre/CsLinux?label=) | ![Last activity](https://img.shields.io/github/last-commit/guitarrapc/cs-linux?label=) |
 
 ## Graduated
 
