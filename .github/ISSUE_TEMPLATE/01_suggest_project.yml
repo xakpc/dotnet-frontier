@@ -1,0 +1,59 @@
+name: Suggest a project
+description: Share a project that pushes .NET somewhere unexpected.
+title: "[Project] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Experiments, prototypes, and early-stage research are welcome. See [what fits](https://github.com/xakpc/dotnet-frontier/blob/main/CONTRIBUTING.md#what-fits).
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Source repository, or the project's site if there is no public repository.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Compilers & Runtimes
+        - NativeAOT & WebAssembly
+        - UI & Desktop
+        - Operating Systems & Bare Metal
+        - Infrastructure & Developer Tools
+        - Embedded & Hardware
+        - AI & Agents
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Short description
+      description: One factual sentence on what it is.
+      placeholder: Experimental capability-based operating system written in C# using NativeAOT.
+    validations:
+      required: true
+  - type: textarea
+    id: interesting
+    attributes:
+      label: What makes it interesting?
+      description: What does it do with .NET that people wouldn't expect?
+    validations:
+      required: true
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Your involvement
+      description: Self-promotion is welcome.
+      options:
+        - label: I work on this project.

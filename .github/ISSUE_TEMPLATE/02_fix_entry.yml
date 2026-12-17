@@ -1,0 +1,18 @@
+name: Fix an entry
+description: Report a dead link, an outdated description, or a project in the wrong section.
+title: "[Fix] "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      placeholder: Project name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What should change?
+      description: Include the correct link or wording if you know it.
+    validations:
+      required: true

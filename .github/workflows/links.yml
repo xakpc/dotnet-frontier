@@ -1,0 +1,30 @@
+name: Check links
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          # x.com blocks automated requests. The issue-form links redirect to a login page.
+          # "owner/repo" is the placeholder used in the contributing guide.
+          args: >-
+            --no-progress
+            --include-fragments
+            --accept 200..=299,429
+            --exclude '^https://x\.com/'
+            --exclude '^https://github\.com/xakpc/dotnet-frontier/issues'
+            --exclude '^https://github\.com/owner/repo'
+            './*.md'

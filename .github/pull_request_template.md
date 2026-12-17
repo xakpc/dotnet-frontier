@@ -1,0 +1,18 @@
+<!-- Adding a project? Fill in everything below. Fixing something? Describe the fix and delete the rest. -->
+
+## Project
+
+**Name:**
+**Link:**
+**Section:**
+
+## What makes it interesting?
+
+<!-- What does it do with .NET that people wouldn't expect? -->
+
+## Checklist
+
+- [ ] I have read the [contributing guide](https://github.com/xakpc/dotnet-frontier/blob/main/CONTRIBUTING.md).
+- [ ] This pull request adds one project, and it isn't already listed.
+- [ ] The entry follows the format: `| [Project](link) | One factual sentence. |`
+- [ ] If this is my own project, I said so above.
