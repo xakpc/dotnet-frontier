@@ -7,7 +7,9 @@ There are two ways to add a project:
 
 ## What fits
 
-A project should do at least one of these:
+We generally want projects before version 1.0, including ones with no release yet.
+
+It should also do at least one of these:
 
 - Push .NET into new or unconventional domains.
 - Explore an interesting technical approach.
@@ -25,23 +27,41 @@ A good project may still be declined if it solves a familiar problem in a famili
 Add one row to the end of the table in the matching section:
 
 ```markdown
-| [Project](https://github.com/owner/repo) | What it is, in one sentence. |
+| [Project](https://github.com/owner/repo) | What it is, in one sentence. | ![Version](https://img.shields.io/github/v/release/owner/repo?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/owner/repo?label=) |
 ```
 
 - Link to the source repository, or to the project's site if there is no public repository.
 - Write one factual sentence that ends with a period.
 - Say what the project does and what is unusual about it. Skip words like "best", "blazing fast", and "modern".
+- Replace `owner/repo` in both badges too. They show the latest version and the last change, and update by themselves.
+- If the project publishes only to NuGet, use `https://img.shields.io/nuget/vpre/PACKAGE?label=` for the version. If it has no release, write "No release".
+- If there is no public repository, write "Not public yet" for the last activity.
 - List a project once, in the section that fits it best.
 
-If the section says "Coming soon", replace that line with a table:
+The README only shows sections that have projects. If yours is missing, add it just before Graduated, and to the contents list:
 
 ```markdown
-| Project | Description |
-|---|---|
-| [Project](https://github.com/owner/repo) | What it is, in one sentence. |
+## Section name
+
+| Project | Description | Version | Last activity |
+|---|---|---|---|
+| [Project](https://github.com/owner/repo) | What it is, in one sentence. | ![Version](https://img.shields.io/github/v/release/owner/repo?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/owner/repo?label=) |
 ```
 
-If no section fits, suggest a new one in your issue or pull request.
+The [suggestion form](https://github.com/xakpc/dotnet-frontier/issues/new?template=01_suggest_project.yml) lists the planned sections. If none fits, suggest a new one.
+
+## Staying on the list
+
+A weekly check reads each project's latest release and last commit. It reports the following, and the curator decides what to do:
+
+- **Reached 1.0:** the project usually moves to Graduated.
+- **No commits for 180 days, archived, or gone:** the project may be removed.
+
+To run the check yourself, install the .NET 10 SDK and the [GitHub CLI](https://cli.github.com), then run:
+
+```sh
+dotnet run scripts/check-projects.cs
+```
 
 ## Pull requests
 

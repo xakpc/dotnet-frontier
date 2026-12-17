@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Experiments, prototypes, and early-stage research are welcome. See [what fits](https://github.com/xakpc/dotnet-frontier/blob/main/CONTRIBUTING.md#what-fits).
+        We generally want pre-1.0 projects. Experiments, prototypes, and early-stage research are welcome. See [what fits](https://github.com/xakpc/dotnet-frontier/blob/main/CONTRIBUTING.md#what-fits).
   - type: input
     id: name
     attributes:
@@ -18,6 +18,14 @@ body:
       label: Link
       description: Source repository, or the project's site if there is no public repository.
       placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Current version
+      description: Generally before 1.0. Write "none" if there is no release yet.
+      placeholder: 0.3.0
     validations:
       required: true
   - type: dropdown

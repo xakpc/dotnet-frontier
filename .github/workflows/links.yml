@@ -19,6 +19,7 @@ jobs:
       - uses: lycheeverse/lychee-action@v2
         with:
           # x.com blocks automated requests. The issue-form links redirect to a login page.
+          # Badges are images that change often and can be rate limited.
           # "owner/repo" is the placeholder used in the contributing guide.
           args: >-
             --no-progress
@@ -27,4 +28,5 @@ jobs:
             --exclude '^https://x\.com/'
             --exclude '^https://github\.com/xakpc/dotnet-frontier/issues'
             --exclude '^https://github\.com/owner/repo'
+            --exclude '^https://img\.shields\.io/'
             './*.md'
