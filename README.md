@@ -52,6 +52,7 @@
 |---|---|---|---|
 | [Basalt](https://github.com/obselate/Basalt) | Capability-based microkernel operating system for x86_64 and ARM64, with a C# kernel and G# system services compiled with NativeAOT. | ![Version](https://img.shields.io/github/v/release/obselate/Basalt?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/obselate/Basalt?label=) |
 | [cs-linux](https://github.com/guitarrapc/cs-linux) | Real Linux kernel translated to C# that runs Linux programs and container images inside a .NET process. | ![Version](https://img.shields.io/nuget/vpre/CsLinux?label=) | ![Last activity](https://img.shields.io/github/last-commit/guitarrapc/cs-linux?label=) |
+| [Melody OS](https://github.com/XenoAtom/XenoAtom.Melody) | Linux-based operating system that runs a NativeAOT-compiled C# program as PID 1 and manages system services in .NET. | No release | ![Last activity](https://img.shields.io/github/last-commit/XenoAtom/XenoAtom.Melody?label=) |
 
 ## Graduated
 
