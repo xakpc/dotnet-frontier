@@ -45,6 +45,7 @@
 | [LibreWPF](https://github.com/wieslawsoltes/LibreWPF) | Cross-platform port of WPF that keeps existing source and XAML and renders through WebGPU. | ![Version](https://img.shields.io/nuget/vpre/LibreWPF.Sdk?label=) | ![Last activity](https://img.shields.io/github/last-commit/wieslawsoltes/LibreWPF?label=) |
 | [OpenAvalon](https://github.com/lextudio/openavalon) | LibreWPF distribution that compiles XAML to C#, with early NativeAOT, iOS, and Android support. | No release | ![Last activity](https://img.shields.io/github/last-commit/lextudio/openavalon?label=) |
 | [CushtyUI](https://github.com/Geevo/CushtyUI) | Cross-platform C# UI framework built for NativeAOT that draws its own controls directly with Direct3D, Vulkan, OpenGL ES, or Metal. | ![Version](https://img.shields.io/nuget/vpre/CushtyUI?label=) | ![Last activity](https://img.shields.io/github/last-commit/Geevo/CushtyUI?label=) |
+| [Goo](https://github.com/obselate/goo) | Declarative .NET UI framework that lets you build interfaces in code without XAML and renders them with Vulkan, Metal, or WebGPU. | ![Version](https://img.shields.io/github/v/release/obselate/goo?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/obselate/goo?label=) |
 
 ## Operating Systems & Bare Metal
 
