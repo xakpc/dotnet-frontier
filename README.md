@@ -34,6 +34,7 @@
 |---|---|---|---|
 | [.NET NativeAOT for WASM](https://github.com/dotnet/runtime/issues/132798) | Bringing NativeAOT compilation to WebAssembly as part of the .NET platform. | Planned for .NET 12 | ![Last activity](https://img.shields.io/github/issues/detail/last-update/dotnet/runtime/132798?label=) |
 | [SharpFlare](https://github.com/sebastienros/SharpFlare) | Cloudflare Workers in C#, compiled ahead of time to standalone WebAssembly. | ![Version](https://img.shields.io/github/v/release/sebastienros/SharpFlare?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/sebastienros/SharpFlare?label=) |
+| [Odinson](https://github.com/zion-sati/Odinson) | C# source generator that builds a reflection-free JSON reader and writer for each annotated type and matches property names directly against UTF-8 bytes. | ![Version](https://img.shields.io/github/v/release/zion-sati/Odinson?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/zion-sati/Odinson?label=) |
 
 ## UI & Desktop
 
@@ -63,7 +64,6 @@ These projects are past 1.0, so they're no longer on the frontier.
 |---|---|---|---|
 | [Cosmos](https://github.com/CosmosOS/Cosmos) | Operating system construction kit for managed languages, rebuilt on NativeAOT in its third generation. | ![Version](https://img.shields.io/github/v/release/CosmosOS/Cosmos?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/CosmosOS/Cosmos?label=) |
 | [Sandvisor](https://github.com/JerryLinLinLin/sandvisor) | Windows 11 sandbox that uses NativeAOT-compiled C# services to manage virtual machines and display guest apps as individual windows on the host desktop. | ![Version](https://img.shields.io/github/v/release/JerryLinLinLin/sandvisor?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/JerryLinLinLin/sandvisor?label=) |
-| [Odinson](https://github.com/zion-sati/Odinson) | C# source generator that builds a reflection-free JSON reader and writer for each annotated type and matches property names directly against UTF-8 bytes. | ![Version](https://img.shields.io/github/v/release/zion-sati/Odinson?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/zion-sati/Odinson?label=) |
 | [WinUI.CodeEditor](https://github.com/xakpc/WinUI.CodeEditor) | WinUI 3 code editor that lays out only lines near the viewport on a single Win2D surface and lets apps embed XAML controls between lines. | ![Version](https://img.shields.io/github/v/release/xakpc/WinUI.CodeEditor?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/xakpc/WinUI.CodeEditor?label=) |
 
 ## What belongs here?
