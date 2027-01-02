@@ -62,6 +62,7 @@ These projects are past 1.0, so they're no longer on the frontier.
 | Project | Description | Version | Last activity |
 |---|---|---|---|
 | [Cosmos](https://github.com/CosmosOS/Cosmos) | Operating system construction kit for managed languages, rebuilt on NativeAOT in its third generation. | ![Version](https://img.shields.io/github/v/release/CosmosOS/Cosmos?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/CosmosOS/Cosmos?label=) |
+| [Sandvisor](https://github.com/JerryLinLinLin/sandvisor) | Windows 11 sandbox that uses NativeAOT-compiled C# services to manage virtual machines and display guest apps as individual windows on the host desktop. | ![Version](https://img.shields.io/github/v/release/JerryLinLinLin/sandvisor?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/JerryLinLinLin/sandvisor?label=) |
 
 ## What belongs here?
 
