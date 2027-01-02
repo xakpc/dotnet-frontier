@@ -34,6 +34,7 @@
 |---|---|---|---|
 | [.NET NativeAOT for WASM](https://github.com/dotnet/runtime/issues/132798) | Bringing NativeAOT compilation to WebAssembly as part of the .NET platform. | Planned for .NET 12 | ![Last activity](https://img.shields.io/github/issues/detail/last-update/dotnet/runtime/132798?label=) |
 | [SharpFlare](https://github.com/sebastienros/SharpFlare) | Cloudflare Workers in C#, compiled ahead of time to standalone WebAssembly. | ![Version](https://img.shields.io/github/v/release/sebastienros/SharpFlare?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/sebastienros/SharpFlare?label=) |
+| [Odinson](https://github.com/zion-sati/Odinson) | C# source generator that builds a reflection-free JSON reader and writer for each annotated type and matches property names directly against UTF-8 bytes. | ![Version](https://img.shields.io/github/v/release/zion-sati/Odinson?include_prereleases&label=) | ![Last activity](https://img.shields.io/github/last-commit/zion-sati/Odinson?label=) |
 
 ## UI & Desktop
 
